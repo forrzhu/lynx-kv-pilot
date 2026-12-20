@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "main_cells": 32,
+  "main_target_controls": 32,
+  "final_tokens_per_cell": 32,
+  "note": "Stopped after the requested minimum experiment; no network measurements."
+}

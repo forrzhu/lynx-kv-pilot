@@ -1,0 +1,37 @@
+{
+  "timestamp_utc": "2026-10-27T22:56:08Z",
+  "slurm_job_id": "647",
+  "python": "3.14.4",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "device": "Tesla T4",
+  "capability": [
+    7,
+    5
+  ],
+  "cuda": "13.0",
+  "dtype": "float16",
+  "attention": "sdpa, explicit MATH backend",
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.2"
+  },
+  "output_tokens": 32,
+  "draft_lengths": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "seed": 20261027,
+  "eos_policy": "fixed 32 tokens; EOS does not stop generation",
+  "timing": "perf_counter wall completion time, GPU synchronized before/after phases; excludes cache copies from model phases; *_model_gpu_ms sums CUDA-event spans of model forwards, excluding greedy argmax and host token handling",
+  "memory_scope": "per-cell allocated peak includes model weights and base caches, draft/verification/continuation; preprocessing peak recorded separately; reserved peak includes allocator history",
+  "numerical_gate": "all parameters, original/reconstructed KV, codec metadata, every forward logits and phase-end KV must be finite; checks occur outside timing; forward logits retained through phase (~10 MiB max extra) to validate after synchronized timing",
+  "timing_repetitions_per_cell": 1,
+  "target_serial": "one independent 32-token baseline per sample, reused across its four draft lengths",
+  "nvidia_smi": "Tesla T4, 15360 MiB, 595.91.07"
+}

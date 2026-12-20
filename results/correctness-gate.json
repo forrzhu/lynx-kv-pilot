@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "short_samples": 2,
+  "lengths": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "short_anchor_cases": 8,
+  "short_identical_target_controls": 8
+}

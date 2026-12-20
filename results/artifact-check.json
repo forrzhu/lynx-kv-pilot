@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "main_outputs_cross_checked": 32,
+  "main_identical_target_controls": 32,
+  "short_outputs_cross_checked": 16,
+  "saved_prompt_ids_hashed": 8,
+  "method": "independently recomputed prefixes and cross-file token-list equality"
+}
